@@ -1,0 +1,12 @@
+mediapipe
+opencv-python
+numpy
+pandas
+torch
+transformers
+langchain
+langchain-community
+langchain-core
+pycocotools
+streamlit
+langchain_huggingface

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.pose/
+.conda/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Large datasets 
+datasets/coco/images/
+datasets/coco/annotations/
+
+# Model caches 
+models/*.pt
+models/*.onnx
+models/*.h5
+models/*.ckpt
+
+# Hugging Face cache
+.cache/
